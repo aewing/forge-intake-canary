@@ -1,0 +1,8 @@
+version: 1
+jobs:
+  intake-canary:
+    on: [pr]
+    runsOn: linux
+    arch: x64
+    steps:
+      - run: echo forge-intake-canary-ok
